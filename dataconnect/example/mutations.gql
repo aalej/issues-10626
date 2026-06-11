@@ -1,0 +1,7 @@
+mutation InsertMovie($title: String!, $genre: String!) @auth(level: NO_ACCESS) {
+  movie_insert(data: { title: $title, genre: $genre })
+}
+
+mutation DeleteAllMovies @auth(level: NO_ACCESS) {
+  movie_deleteMany(all: true)
+}

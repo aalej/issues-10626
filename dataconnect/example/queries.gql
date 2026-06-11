@@ -1,0 +1,8 @@
+query ListMovies @auth(level: NO_ACCESS) {
+  movies {
+    id
+    title
+    genre
+  }
+}
+

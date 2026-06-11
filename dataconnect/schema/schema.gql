@@ -1,0 +1,7 @@
+type Movie @table {
+  id: UUID! @default(expr: "uuidV4()")
+  title: String!
+  genre: String
+  year: Int @index
+  rating: Float
+}
