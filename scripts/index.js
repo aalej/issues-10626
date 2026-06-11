@@ -23,6 +23,8 @@ while (diff === "") {
 }
 
 const firebaseVersion = spawnSync('firebase', ["--version"], { encoding: "utf-8" }).stdout.trim()
-console.log(`--- ran "firebase dataconnect:sdk:generate" ${counter} times with ${firebaseVersion} before changes occurred`)
-console.log("--- git diff:")
+console.log("--------------- git diff ---------------")
 console.log(diff)
+console.log("--------------- git diff ---------------")
+
+console.log(`--- ran "firebase dataconnect:sdk:generate" ${counter} times with ${firebaseVersion} before changes occurred`)
